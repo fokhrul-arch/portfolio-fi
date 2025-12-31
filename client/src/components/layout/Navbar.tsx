@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Moon, Sun } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { personalInfo } from "@/lib/data";
@@ -16,7 +16,6 @@ const navItems = [
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [isDark, setIsDark] = useState(true);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -25,14 +24,6 @@ export function Navbar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  useEffect(() => {
-    if (isDark) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
-  }, [isDark]);
 
   return (
     <nav
@@ -59,20 +50,8 @@ export function Navbar() {
           ))}
         </div>
 
-        {/* Right Side - Theme Toggle + Hire Button */}
+        {/* Right Side - Hire Button */}
         <div className="flex items-center gap-4">
-          <button
-            onClick={() => setIsDark(!isDark)}
-            className="p-2 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors"
-            aria-label="Toggle theme"
-          >
-            {isDark ? (
-              <Sun className="w-5 h-5 text-yellow-400" />
-            ) : (
-              <Moon className="w-5 h-5 text-slate-700" />
-            )}
-          </button>
-
           <Button variant="default" size="sm" className="hidden md:inline-flex" asChild>
             <a href="#contact">Hire Me</a>
           </Button>
