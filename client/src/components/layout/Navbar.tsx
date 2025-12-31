@@ -53,7 +53,7 @@ export function Navbar() {
         {/* Right Side - Hire Button */}
         <div className="flex items-center gap-4">
           <Button variant="default" size="sm" className="hidden md:inline-flex" asChild>
-            <a href="#contact">Hire Me</a>
+            <a href="#contact">Contact Me</a>
           </Button>
 
           {/* Mobile Nav Toggle */}
@@ -78,7 +78,7 @@ export function Navbar() {
               </a>
             ))}
             <Button className="w-full" asChild>
-              <a href="#contact" onClick={() => setIsOpen(false)}>Hire Me</a>
+              <a href="#contact" onClick={() => setIsOpen(false)}>Contact Me</a>
             </Button>
           </div>
         </div>
