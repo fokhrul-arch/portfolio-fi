@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Fokhrul Islam | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Md Fokhrul Islam - Full Stack Developer specializing in modern web technologies">
+    
+    <meta property="og:title" content="Md Fokhrul Islam - Full Stack Developer">
+    <meta property="og:description" content="Portfolio of Md Fokhrul Islam - Full Stack Developer specializing in modern web technologies">
+    <meta property="og:type" content="website">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Md Fokhrul Islam - Full Stack Developer">
+    <meta name="twitter:description" content="Portfolio of Md Fokhrul Islam - Full Stack Developer">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">Md<span>.</span></a>
+                
+                <div class="nav-links desktop">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="#contact" class="btn btn-primary desktop">Contact Me</a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#hero" onclick="closeMobileMenu()">Home</a>
+                <a href="#about" onclick="closeMobileMenu()">About</a>
+                <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+                <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+                <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+                <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+                <a href="#contact" class="btn btn-primary" onclick="closeMobileMenu()">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge">Available for opportunities</div>
+                    <h1 class="hero-title">Hi, this is <br><span class="gradient">Md Fokhrul Islam</span></h1>
+                    <p class="hero-bio">I build accessible, pixel-perfect, secure, and performant web applications with a focus on user experience.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="resume.pdf" download class="btn btn-outline">📥 Download CV</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" title="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2s9 5 20 0a9.5 9.5 0 0 0-9-5.5"/></svg>
+                        </a>
+                        <a href="mailto:hello@fokhrul.com" title="Email">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="https://via.placeholder.com/400x400?text=Your+Photo" alt="Md Fokhrul Islam">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p>I'm a passionate full-stack developer with a strong foundation in both frontend and backend technologies. With expertise in modern web technologies, I create scalable and user-friendly applications. I'm committed to writing clean, maintainable code and staying updated with the latest industry trends.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight">✓ Expert in modern web technologies and frameworks</div>
+                        <div class="highlight">✓ Passionate about creating user-friendly interfaces</div>
+                        <div class="highlight">✓ Strong problem-solving and analytical skills</div>
+                        <div class="highlight">✓ Experienced in agile and collaborative environments</div>
+                        <div class="highlight">✓ Continuous learner and tech enthusiast</div>
+                        <div class="highlight">✓ Committed to writing clean and maintainable code</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">A comprehensive toolkit that allows me to build robust and scalable applications.</p>
+            
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">💻</span>
+                        <h3>Technical</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>C</span>
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>SQL</span>
+                        <span>React</span>
+                        <span>TailwindCSS</span>
+                        <span>Node.js</span>
+                    </div>
+                </div>
+
+                <!-- Professional Skills -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">📊</span>
+                        <h3>Professional</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span>Documentation</span>
+                        <span>Project coordination</span>
+                        <span>Stakeholder communication</span>
+                        <span>Report writing</span>
+                        <span>Presentation design</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">🛠️</span>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span>Git/GitHub</span>
+                        <span>VS Code</span>
+                        <span>MS Office</span>
+                        <span>Google Workspace</span>
+                        <span>Jupyter</span>
+                        <span>Figma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A selection of projects that showcase my passion for building.</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=500&auto=format&fit=crop" alt="E-Commerce Platform">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>E-Commerce Platform</h3>
+                            <div class="project-links">
+                                <a href="#" target="_blank" title="GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                                <a href="#" target="_blank" title="Live Demo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <p>A full-featured online store built with Next.js, Stripe, and Sanity CMS. Features include real-time inventory, user authentication, and a custom admin dashboard.</p>
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                            <span>Stripe</span>
+                            <span>Sanity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1540350394557-8d14678e7f91?q=80&w=500&auto=format&fit=crop" alt="Task Management">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Task Management App</h3>
+                            <div class="project-links">
+                                <a href="#" target="_blank" title="GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                                <a href="#" target="_blank" title="Live Demo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <p>A collaborative task management tool with real-time updates using WebSockets. Supports drag-and-drop interfaces and team workspaces.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Socket.io</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=500&auto=format&fit=crop" alt="AI Content Generator">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>AI Content Generator</h3>
+                            <div class="project-links">
+                                <a href="#" target="_blank" title="GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                                <a href="#" target="_blank" title="Live Demo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <p>SaaS application leveraging OpenAI API to help marketers generate blog posts and social media content. Includes subscription management.</p>
+                        <div class="project-tags">
+                            <span>OpenAI</span>
+                            <span>React</span>
+                            <span>Tailwind</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="experience-grid">
+                <!-- Work Experience -->
+                <div class="experience-column">
+                    <h2>Experience</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Senior Frontend Developer</h3>
+                                <p class="company">Tech Solutions Inc.</p>
+                                <p class="period">2021 - Present</p>
+                                <p class="description">Leading the frontend team in rebuilding the legacy dashboard using React and TypeScript. Improved load times by 40%.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Full Stack Developer</h3>
+                                <p class="company">Creative Agency</p>
+                                <p class="period">2019 - 2021</p>
+                                <p class="description">Developed custom websites and web applications for diverse clients. Implemented CMS solutions and integrated third-party APIs.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Junior Developer</h3>
+                                <p class="company">StartUp Hub</p>
+                                <p class="period">2018 - 2019</p>
+                                <p class="description">Collaborated on the development of a MVP for a fintech product. Assisted in backend API development and database design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="experience-column">
+                    <h2>Education</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Bachelor of Science in Computer Science</h3>
+                                <p class="company">University of Technology</p>
+                                <p class="period">2014 - 2018</p>
+                                <p class="description">Graduated with Honors. Specialized in Software Engineering and Artificial Intelligence.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have a project in mind or just want to say hi? I'm always open to new opportunities.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's talk about everything!</h3>
+                    <p>Don't like forms? Send me an email. 👋</p>
+                    
+                    <div class="contact-items">
+                        <a href="mailto:hello@fokhrul.com" class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>hello@fokhrul.com</span>
+                        </a>
+
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Remote / Worldwide</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <h4>Socials</h4>
+                        <div class="social-buttons">
+                            <a href="https://github.com" target="_blank" class="social-btn">GitHub</a>
+                            <a href="https://linkedin.com" target="_blank" class="social-btn">LinkedIn</a>
+                            <a href="https://twitter.com" target="_blank" class="social-btn">Twitter</a>
+                            <a href="mailto:hello@fokhrul.com" class="social-btn">Email</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Md Fokhrul Islam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
