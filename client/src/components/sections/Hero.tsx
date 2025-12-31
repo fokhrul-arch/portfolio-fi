@@ -2,20 +2,14 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowDown, Download } from "lucide-react";
 import { personalInfo } from "@/lib/data";
-import heroBg from "@assets/generated_images/abstract_dark_tech_background_with_blue_and_purple_gradients.png";
 import profileImg from "@assets/generated_images/professional_developer_portrait_headshot.png";
 
 export function Hero() {
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
-      {/* Background Image with Overlay */}
+      {/* Clean Background */}
       <div className="absolute inset-0 z-0">
-        <img 
-          src={heroBg} 
-          alt="Abstract Background" 
-          className="w-full h-full object-cover opacity-30"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/10 via-background/60 to-background" />
+        <div className="absolute inset-0 bg-gradient-to-b from-background via-background to-background" />
       </div>
 
       <div className="container px-4 md:px-6 relative z-10">
