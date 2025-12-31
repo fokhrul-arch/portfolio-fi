@@ -1,10 +1,11 @@
-import { Github, Linkedin, Mail, Twitter, Code2, Palette, Database, Globe } from "lucide-react";
+import { Github, Linkedin, Mail, Twitter, Code2, Palette, Database, Globe, Briefcase, Wrench } from "lucide-react";
 
 export const personalInfo = {
-  name: "John Doe",
+  name: "Md Fokhrul Islam",
   title: "Full Stack Developer",
   bio: "I build accessible, pixel-perfect, secure, and performant web applications with a focus on user experience.",
-  email: "hello@johndoe.com",
+  email: "hello@fokhrul.com",
+  cvUrl: "#", // Update this with actual CV URL or set to a blob/file
   socials: [
     {
       name: "GitHub",
@@ -23,27 +24,29 @@ export const personalInfo = {
     },
     {
       name: "Email",
-      url: "mailto:hello@johndoe.com",
+      url: "mailto:hello@fokhrul.com",
       icon: Mail,
     }
   ]
 };
 
+export const aboutText = `I'm a passionate full-stack developer with a strong foundation in both frontend and backend technologies. With expertise in modern web technologies, I create scalable and user-friendly applications. I'm committed to writing clean, maintainable code and staying updated with the latest industry trends.`;
+
 export const skills = [
   {
-    category: "Frontend",
-    icon: Palette,
-    items: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Framer Motion", "Redux"]
-  },
-  {
-    category: "Backend",
-    icon: Database,
-    items: ["Node.js", "Express", "PostgreSQL", "GraphQL", "Prisma", "Redis"]
-  },
-  {
-    category: "Tools & DevOps",
+    category: "Technical",
     icon: Code2,
-    items: ["Git", "Docker", "AWS", "CI/CD", "Jest", "Figma"]
+    items: ["Python", "Java", "C", "JavaScript", "HTML", "CSS", "SQL", "React", "TailwindCSS", "Node.js"]
+  },
+  {
+    category: "Professional",
+    icon: Briefcase,
+    items: ["Documentation", "Project coordination", "Stakeholder communication", "Report writing", "Presentation design"]
+  },
+  {
+    category: "Tools",
+    icon: Wrench,
+    items: ["Git/GitHub", "VS Code", "MS Office", "Google Workspace", "Jupyter", "Figma"]
   }
 ];
 

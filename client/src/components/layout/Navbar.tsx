@@ -1,11 +1,12 @@
 import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Moon, Sun } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { personalInfo } from "@/lib/data";
 
 const navItems = [
   { name: "Home", href: "#hero" },
+  { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Experience", href: "#experience" },
@@ -15,6 +16,7 @@ const navItems = [
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [isDark, setIsDark] = useState(true);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -23,6 +25,14 @@ export function Navbar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  useEffect(() => {
+    if (isDark) {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+  }, [isDark]);
 
   return (
     <nav
@@ -33,7 +43,7 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6 flex justify-between items-center">
         <a href="#" className="text-xl font-bold font-heading tracking-tighter hover:text-primary transition-colors">
-          {personalInfo.name}<span className="text-primary">.</span>
+          {personalInfo.name.split(' ')[0]}<span className="text-primary">.</span>
         </a>
 
         {/* Desktop Nav */}
@@ -47,15 +57,31 @@ export function Navbar() {
               {item.name}
             </a>
           ))}
-          <Button variant="default" size="sm" asChild>
-            <a href="#contact">Hire Me</a>
-          </Button>
         </div>
 
-        {/* Mobile Nav Toggle */}
-        <button className="md:hidden" onClick={() => setIsOpen(!isOpen)}>
-          {isOpen ? <X /> : <Menu />}
-        </button>
+        {/* Right Side - Theme Toggle + Hire Button */}
+        <div className="flex items-center gap-4">
+          <button
+            onClick={() => setIsDark(!isDark)}
+            className="p-2 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors"
+            aria-label="Toggle theme"
+          >
+            {isDark ? (
+              <Sun className="w-5 h-5 text-yellow-400" />
+            ) : (
+              <Moon className="w-5 h-5 text-slate-700" />
+            )}
+          </button>
+
+          <Button variant="default" size="sm" className="hidden md:inline-flex" asChild>
+            <a href="#contact">Hire Me</a>
+          </Button>
+
+          {/* Mobile Nav Toggle */}
+          <button className="md:hidden" onClick={() => setIsOpen(!isOpen)}>
+            {isOpen ? <X /> : <Menu />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Nav Menu */}
