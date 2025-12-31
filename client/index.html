@@ -1,29 +1,383 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-
-    <title>Md Fokhrul Islam | Full Stack Developer</title>
-    <meta name="description" content="Portfolio of Md Fokhrul Islam - Full Stack Developer specializing in modern web technologies with expertise in Python, JavaScript, React, and Node.js." />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Fokhrul Islam | Computer Science Graduate & Project Coordinator</title>
+    <meta name="description" content="Portfolio of Md. Fokhrul Islam - Computer Science Graduate & Project Coordinator Specialist. Explore my projects and experience.">
     
-    <meta property="og:title" content="Md Fokhrul Islam - Full Stack Developer" />
-    <meta property="og:description" content="Portfolio of Md Fokhrul Islam - Full Stack Developer specializing in modern web technologies with expertise in Python, JavaScript, React, and Node.js." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/favicon.png" />
+    <meta property="og:title" content="Md. Fokhrul Islam - Computer Science Graduate & Project Coordinator">
+    <meta property="og:description" content="Portfolio of Md. Fokhrul Islam - Computer Science Graduate & Project Coordinator Specialist. Explore my projects and experience.">
+    <meta property="og:type" content="website">
     
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Md Fokhrul Islam - Full Stack Developer" />
-    <meta name="twitter:description" content="Portfolio of Md Fokhrul Islam - Full Stack Developer specializing in modern web technologies with expertise in Python, JavaScript, React, and Node.js." />
-    <meta name="twitter:image" content="/favicon.png" />
-
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Md. Fokhrul Islam - Computer Science Graduate & Project Coordinator">
+    <meta name="twitter:description" content="Portfolio of Md. Fokhrul Islam - Computer Science Graduate & Project Coordinator Specialist">
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">Md<span>.</span></a>
+                
+                <div class="nav-links desktop">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <a href="#contact" class="btn btn-primary desktop">Contact Me</a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#hero" onclick="closeMobileMenu()">Home</a>
+                <a href="#about" onclick="closeMobileMenu()">About</a>
+                <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+                <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+                <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+                <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+                <a href="#contact" class="btn btn-primary" onclick="closeMobileMenu()">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="badge">Available for opportunities in Dhaka</div>
+                    <h1 class="hero-title">Hi, I'm <br><span class="gradient">Md. Fokhrul Islam</span></h1>
+                    <p class="hero-bio">Computer Science Graduate & Project Coordinator Specialist. Open to project coordinator, entry-level IT, and academic roles.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">💬 Contact Me</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/fokhrul-arch" target="_blank" title="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/fokhrulislam76/" target="_blank" title="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="mailto:fokhrulmd76@gmail.com" title="Email">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="https://fokhrul-arch.github.io/MdFI.jpeg" alt="Md. Fokhrul Islam">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p>I'm a Computer Science graduate and project coordinator specialist with a passion for documentation, coordination, and technical literacy. Open to project coordinator, entry-level IT, and academic roles in Dhaka. I specialize in blending documentation standards, stakeholder communication, and technical implementation.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight">✓ Strong focus on documentation and clear communication</div>
+                        <div class="highlight">✓ Experience in project coordination and event management</div>
+                        <div class="highlight">✓ Skilled in IEEE/Elsevier-standard documentation</div>
+                        <div class="highlight">✓ Research and data analysis expertise</div>
+                        <div class="highlight">✓ Proficient in Python, Java, JavaScript, and web technologies</div>
+                        <div class="highlight">✓ Passionate about academic writing and technical implementation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">A comprehensive toolkit that allows me to build robust and scalable applications.</p>
+            
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">💻</span>
+                        <h3>Technical</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>C</span>
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>SQL</span>
+                        <span>React (basics)</span>
+                        <span>TailwindCSS</span>
+                        <span>Node.js (basics)</span>
+                    </div>
+                </div>
+
+                <!-- Professional Skills -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">📊</span>
+                        <h3>Professional</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span>Documentation</span>
+                        <span>Project coordination</span>
+                        <span>Stakeholder communication</span>
+                        <span>Report writing</span>
+                        <span>Presentation design</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">🛠️</span>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-items">
+                        <span>Git/GitHub</span>
+                        <span>VS Code</span>
+                        <span>MS Office</span>
+                        <span>Google Workspace</span>
+                        <span>Jupyter</span>
+                        <span>Figma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A selection of projects that showcase my passion for building.</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://fokhrul-arch.github.io/FE.png" alt="Food Ecommerce">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Food Ecommerce</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/fokhrul-arch/Food-ecommerce" target="_blank" title="GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                                <a href="https://fokhrul-arch.github.io/Food-ecommerce/" target="_blank" title="Live Demo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <p>A static frontend shopping site for artisan spices and condiments, featuring dynamic product rendering, cart management, and checkout flow.</p>
+                        <div class="project-tags">
+                            <span>TypeScript</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://fokhrul-arch.github.io/expense.png" alt="Expense Tracker">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Expense Tracker</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/fokhrul-arch/expense-tracker" target="_blank" title="GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                                <a href="https://example.com/" target="_blank" title="Live Demo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <p>A full-stack app to track personal expenses with secure authentication and dynamic data visualization.</p>
+                        <div class="project-tags">
+                            <span>React (Vite)</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                            <span>Axios</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://fokhrul-arch.github.io/bug.png" alt="Bug Tracker">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Bug Tracker</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/fokhrul-arch/bug-tracker" target="_blank" title="GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                                <a href="#" target="_blank" title="Live Demo">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <p>A project management tool for reporting, assigning, and resolving bugs, featuring role-based access and email notifications.</p>
+                        <div class="project-tags">
+                            <span>React (Vite)</span>
+                            <span>Tailwind CSS</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="experience-grid">
+                <!-- Work Experience -->
+                <div class="experience-column">
+                    <h2>Experience</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Project Coordinator (Volunteer)</h3>
+                                <p class="company">University Tech Club</p>
+                                <p class="period">2023</p>
+                                <p class="description">Coordinated a university tech event with 200+ participants and 10 partner booths. Managed communication, schedules, and documentation across stakeholders. Delivered post-event report and lessons learned to improve future events.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Research Assistant (Academic)</h3>
+                                <p class="company">United International University</p>
+                                <p class="period">2022–2023</p>
+                                <p class="description">Prepared IEEE/Elsevier-standard documentation and literature reviews. Analyzed datasets and visualized results using Python and LaTeX. Contributed to methodology, experiments, and reproducible code.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="experience-column">
+                    <h2>Education</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>B.Sc. in Computer Science & Engineering</h3>
+                                <p class="company">United International University, Dhaka</p>
+                                <p class="period">Graduation, 2025</p>
+                                <p class="description">Strong focus on academic writing and research documentation. Projects in AI/ML, fraud detection, and digital image processing. Final Year Design project aligned with practical implementation and clear reporting.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Have a project in mind or just want to say hi? I'm always open to new opportunities.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's talk about everything!</h3>
+                    <p>Open to project coordinator, entry-level IT, and academic roles. 👋</p>
+                    
+                    <div class="contact-items">
+                        <a href="mailto:fokhrulmd76@gmail.com" class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>fokhrulmd76@gmail.com</span>
+                        </a>
+
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Remote / Worldwide</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <h4>Connect with Me</h4>
+                        <div class="social-buttons">
+                            <a href="https://github.com/fokhrul-arch" target="_blank" class="social-btn">GitHub</a>
+                            <a href="https://www.linkedin.com/in/fokhrulislam76/" target="_blank" class="social-btn">LinkedIn</a>
+                            <a href="mailto:fokhrulmd76@gmail.com" class="social-btn">Email</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="hello@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Md. Fokhrul Islam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
