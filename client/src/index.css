@@ -41,7 +41,7 @@
 }
 
 :root {
-  /* Elegant Dark Theme with eye-soothing colors */
+  /* Elegant Dark Theme with masculine aesthetic colors */
   --background: 220 30% 8%;
   --foreground: 210 20% 92%;
   
@@ -51,7 +51,7 @@
   --popover: 220 25% 12%;
   --popover-foreground: 210 15% 70%;
   
-  --primary: 270 60% 55%; /* Soft Purple */
+  --primary: 200 80% 48%; /* Deep Teal/Blue */
   --primary-foreground: 210 40% 98%;
   
   --secondary: 220 20% 18%;
@@ -60,7 +60,7 @@
   --muted: 220 15% 22%;
   --muted-foreground: 210 15% 65%;
   
-  --accent: 190 70% 50%; /* Cyan/Turquoise */
+  --accent: 35 85% 55%; /* Golden/Amber */
   --accent-foreground: 210 40% 98%;
   
   --destructive: 0 60% 50%;
@@ -68,12 +68,12 @@
   
   --border: 220 25% 20%;
   --input: 220 25% 20%;
-  --ring: 270 60% 55%;
+  --ring: 200 80% 48%;
   
   --radius: 0.5rem;
   
-  --chart-1: 270 60% 55%;
-  --chart-2: 190 70% 50%;
+  --chart-1: 200 80% 48%;
+  --chart-2: 35 85% 55%;
   --chart-3: 160 65% 50%;
   --chart-4: 280 65% 60%;
   --chart-5: 340 75% 55%;
